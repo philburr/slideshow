@@ -2,3 +2,4 @@ __pycache__/
 photos/
 *.json
 .DS_Store
+*.pickle
